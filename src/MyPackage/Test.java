@@ -9,7 +9,6 @@ public class Test {
 		try {
 			AssetsDAO.insert(a1);
 		} catch (SQLException e) {
-			// TODO Auto-generated catch block
 			e.printStackTrace();
 		}
 	}
