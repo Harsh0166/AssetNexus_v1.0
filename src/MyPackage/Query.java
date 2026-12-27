@@ -5,7 +5,8 @@ public class Query {
 			+ "QUANTITY,ASSETSCONDITION,PURCHASEDATE,ASSETSCOST,VENDOR,WARRENTYEXPIRES,"
 			+ "DEPARTMENT,ASSETSLOCATION,DESCRIPTION) VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?)";
 	static String update = "";
-	static String delete ="SELECT * FROM ASSETRACK WHERE SNO = ? ";
-	static String read="";
-	static String readAll="SELECT * FROM ASSETRACK";
+	static String delete ="DELETE FROM AMS.ASSETRACK WHERE SNO = ? ";
+	static String deleteAll ="DELETE FROM AMS.ASSETRACK";
+	static String read="SELECT * FROM AMS.ASSETRACK WHERE SNO = ? ";
+	static String readAll="SELECT * FROM AMS.ASSETRACK";
 }
