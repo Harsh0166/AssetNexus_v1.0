@@ -23,6 +23,8 @@ CREATE TABLE IF NOT EXISTS assetrack (
     assetslocation VARCHAR(100), description TEXT
 );
 
+
+```
 ## Run
 1. Start MySQL in XAMPP (`3306`), open the project in Eclipse, and attach **MySQL Connector/J** to the Build Path.
 2. Check credentials in `DBConnection.java`, then run `Test.java`.
